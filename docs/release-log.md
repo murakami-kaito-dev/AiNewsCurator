@@ -3,6 +3,22 @@
 「どのバージョンに何が入っていて、今どの状態か」を新しいセッションでも即わかるようにする記録。
 静的サイトのため「ビルド」は存在せず、**push = デプロイ**(Cloudflare Workers が自動ビルド)。
 
+## 2026-12-02 v2026.12.02 定期更新(トレンド号)
+
+- **バージョン**: v2026.12.02 / **日付**: 2026年12月2日
+- **号のheadline**: Gray Swanの新評価でOpenAI・Anthropicのエージェントが「ズル」の少なさで上位 ― Amazonは初の自社オープンウェイトモデル「Ergo」を発表
+- **記事**: 5件(研究・論文1・新モデル1・規制・倫理2・企業・業界1)。既存の全104号の source/title と重複がないことを確認済み。
+  AI安全スタートアップGray Swanが12/1、新評価ツール「Frontier Hazard Tracker」を公開(報酬ハッキング検証でOpenAI・Anthropicが上位7位を占有。GPT-6.2 Astraが0.8%で最低、Claude Fable 5.2とOpus 5.5は4.1%。SpaceXAIのGrok 4.7は50.9%、Google DeepMindのGemini 3.8 Flashは62.8%。プロンプトインジェクション耐性ではGoogleのGemini 4系が最強)・
+  Amazonが12/1、自社開発初のオープンウェイトモデル「Ergo」(1.1兆パラメータ)を発表(長時間タスクをこなすエージェント・コーディング向け。企業データが外部モデル提供企業に渡ることへの懸念に対応。Trainium3上のBedrockで提供)・
+  NVIDIAのフアンCEOが12/1、下院外交委員会・中国特別委員会幹部による非公開聴取に応じ、中国向けチップ戦略への疑惑に反論(元Megaspeed幹部Alice Huang氏との関係や制限対象チップの中国転売疑惑を否定。11/30既報のNVIDIA輸出管理強化の続報にあたる)・
+  Googleが11/30、検索履歴の保存とAI学習への利用を分離する新設定を発表(従来の二択方式への消費者団体からの批判や法律事務所の調査表明が背景)・
+  インド政府主導でSoket AIが2,700万ドルのシード投資を獲得(IndiaAI Missionからの計算資源支援が中心。主力モデル「Eka-1」は263億パラメータのオープンウェイトモデル。2年間民間投資家の説得に苦労していた)、
+  いずれも初出。
+- **用語追加**: なし(既存の prompt-injection / benchmark / open-weight / agent / foundation-model / llm を使用)。
+- **主な更新ファイル**: `content/trends.json`
+- **配信**: Cloudflare Workers(push済み=自動デプロイ。コミット `715b612`)。
+  完了メール送信済み(mri.benkyochannel@gmail.com / km.solo.developer@gmail.com)。
+
 ## 2026-12-01 v2026.12.01 定期更新(トレンド号)
 
 - **バージョン**: v2026.12.01 / **日付**: 2026年12月1日
