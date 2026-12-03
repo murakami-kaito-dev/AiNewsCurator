@@ -3,6 +3,20 @@
 「どのバージョンに何が入っていて、今どの状態か」を新しいセッションでも即わかるようにする記録。
 静的サイトのため「ビルド」は存在せず、**push = デプロイ**(Cloudflare Workers が自動ビルド)。
 
+## 2026-12-04 v2026.12.04 定期更新(トレンド号)
+
+- **バージョン**: v2026.12.04 / **日付**: 2026年12月4日
+- **号のheadline**: AWS、AIエージェントの逸脱を数学的に防ぐ「Greenlight」を発表 ― Anthropicは耐量子暗号の基盤数学への理論的攻撃手法を公開
+- **記事**: 3件(ツール・サービス1・研究・論文1・規制・倫理1)。既存の全106号の source/title と重複がないことを確認済み。
+  AWSが「AWS re:Invent」で、AIエージェントの行動を自然言語ルール→決定論的規則への変換により数学的に検証・強制する新サービス「AWS Greenlight」を発表(プレビュー公開。Kiro・Claude Code・Codexから利用可能)・
+  Anthropicが11/30、NIST策定の耐量子暗号標準「ML-KEM」「ML-DSA」の基盤数学に対する理論的な量子攻撃手法を発表(事前に第三者の暗号研究者グループが検証し「直ちの脅威ではない」と結論)・
+  SpaceXがAI学習用データセンター「Starmind」(テキサス州Starbase)にBloom Energy製燃料電池を4.3GW分導入する計画で、同じ敷地のガスタービン群との排出量合算により大気汚染規制の基準を超える可能性が浮上(12/1報道)、
+  いずれも初出。
+- **用語追加**: `automated-reasoning`(自動推論)を `content/glossary.json` と content-guide.md の用語slug一覧に追加。
+- **主な更新ファイル**: `content/trends.json`, `content/glossary.json`
+- **配信**: Cloudflare Workers(push済み=自動デプロイ。コミット `2d4ebc9`)。
+  完了メール送信済み(mri.benkyochannel@gmail.com / km.solo.developer@gmail.com)。
+
 ## 2026-12-03 v2026.12.03 定期更新(トレンド号)
 
 - **バージョン**: v2026.12.03 / **日付**: 2026年12月3日
