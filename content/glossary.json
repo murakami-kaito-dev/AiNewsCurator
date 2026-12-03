@@ -1,5 +1,5 @@
 {
-  "updated": "2026.11.25",
+  "updated": "2026.12.04",
   "terms": [
     {
       "slug": "perplexity",
@@ -1173,6 +1173,19 @@
         "llm",
         "agent",
         "inference"
+      ]
+    },
+    {
+      "slug": "automated-reasoning",
+      "term": "自動推論 (automated reasoning)",
+      "reading": "じどうすいろん",
+      "category": "安全性",
+      "definition": "確率で答えを出す[[glossary:llm|LLM]]とは異なり、数学的な論理(形式手法)を使って「ルールがどんな場合でも破られない」ことを証明する技術です。想定したケースだけを個別に確認するテストと違い、あらゆる経路を論理的に検証できます。",
+      "context": "AWSはIAMのアクセス制御など自社の重要なセキュリティ機能で10年以上本番運用してきた技術で、2026年には金銭操作や顧客対応など高リスクな業務を任せる[[glossary:agent|AIエージェント]]の行動を、エージェント自身の判断に頼らず外側から強制する用途(AWS Greenlightなど)に応用され始めています。",
+      "related": [
+        "agent",
+        "ai-safety",
+        "orchestration"
       ]
     }
   ]
