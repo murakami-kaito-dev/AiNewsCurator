@@ -3,6 +3,20 @@
 「どのバージョンに何が入っていて、今どの状態か」を新しいセッションでも即わかるようにする記録。
 静的サイトのため「ビルド」は存在せず、**push = デプロイ**(Cloudflare Workers が自動ビルド)。
 
+## 2026-12-05 v2026.12.05 定期更新(トレンド号)
+
+- **バージョン**: v2026.12.05 / **日付**: 2026年12月5日
+- **号のheadline**: NVIDIA、長時間稼働エージェント向け新モデル群「Nemotron 4」を発表 ― Cursorは「Grok Build」に改称
+- **記事**: 3件(新モデル1・ツール・サービス1・企業・業界1)。既存の全107号の source/title と重複がないことを確認済み。
+  NVIDIAが12/1、GTCワシントンD.C.でオープンな新モデル群「Nemotron 4」を発表(上位「Nemotron 4 Super」は長時間自律稼働するエージェント向け。トークン生成速度は従来比最大5倍と主張するが比較条件は非公開。判断特化型モデル「Nemotron 3.5 Decision」も発表)・
+  AIコーディングツール「Cursor」が11/30、SpaceX傘下での名称を「Grok Build」に変更(600億ドル買収完結から3カ月。SpaceX独自のターミナル型エージェント「Grok Build」とCursorのエージェント基盤を統合)・
+  Anthropicが12月のNasdaq100定期入れ替えで指数に加わるとの観測が強まる(Nasdaqの公式発表はまだないが、報道では12/11に結果発表・12/18か21日に組み入れの見通し。JPMorganは指数連動ファンドによる買いを約127億ドルと推計)、
+  いずれも初出(11月のAnthropic IPO上場・11月のNemotron 3.5・Cursorに関する過去号とは別事象の続報)。
+- **用語追加**: なし(既存の open-weight / agent / decision-model / foundation-model / context-window を使用)。
+- **主な更新ファイル**: `content/trends.json`
+- **配信**: Cloudflare Workers(push済み=自動デプロイ。コミット `60baf7e`)。
+  完了メール送信済み(mri.benkyochannel@gmail.com / km.solo.developer@gmail.com)。
+
 ## 2026-12-04 v2026.12.04 定期更新(トレンド号)
 
 - **バージョン**: v2026.12.04 / **日付**: 2026年12月4日
