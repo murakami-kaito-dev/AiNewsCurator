@@ -1,6 +1,56 @@
 {
-  "updated": "2026.12.08",
+  "updated": "2026.12.09",
   "issues": [
+    {
+      "version": "v2026.12.09",
+      "date": "2026年12月9日",
+      "updated": "2026.12.09",
+      "headline": "NSA、OpenAIとAnthropicに暗号解読研究の一時停止を要請と報道 ― Googleは3次元の幾何学の難問解決にAIを活用",
+      "items": [
+        {
+          "title": "NSA、OpenAIとAnthropicに暗号解読に関わるAI研究の一時停止を要請と報道 ― Googleも対象か",
+          "category": "規制・倫理",
+          "source": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+          "lead": "米国家安全保障局(NSA)が、OpenAIとAnthropicに対しAIを使った暗号解読研究の一時停止を要請したと、New York TimesやAxiosが相次いで報じました。Reutersの報道では、Googleも同様の要請を受けて研究を停止したとされています。",
+          "body": "報道によれば、各社のAIモデルが、暗号解読につながる数学的な進展を予想より速いペースで見せたため、NSAは研究を小規模な専門チームに限定し、NSAと緊密に連携するよう求めたとされています。OpenAIとAnthropicは12月上旬に共同声明を出し、見つかった脆弱性は現時点で直接の脅威にはならないとしています。",
+          "briefing": [
+            "NSAがOpenAIとAnthropicに暗号解読に関わるAI研究の一時停止を要請と複数メディアが報道",
+            "Reuters報道ではGoogleも同様の要請を受け、研究を停止したとされる",
+            "対象とされるのはcurve25519やP-256など広く使われる暗号方式",
+            "OpenAIとAnthropicは共同声明で「現時点で直接の脅威にはならない」と説明"
+          ],
+          "explanation": "この件は、12月上旬にAnthropicとOpenAIが発表した「実験中に暗号の弱点を発見した」という共同声明の続報です。AIが暗号解読に使われる数学の研究を加速させるという懸念は、インターネットの安全性を支える暗号方式が将来的に解読される可能性に直結するため、一国家機関が民間のAI研究に介入を要請した前例として注目されています。確定した事実は少なく、関係各社や当局は詳細の公式コメントを避けています。"
+        },
+        {
+          "title": "Google、3次元の未解決問題「Hadwiger被覆問題」の証明にGemini 4 Carbonが貢献と発表",
+          "category": "研究・論文",
+          "source": "https://www.eweek.com/news/google-gemini-hadwiger-covering-conjecture/",
+          "lead": "Googleの研究者らが、3次元の凸体に関する70年来の未解決問題「Hadwiger被覆問題」の証明にAIモデル「Gemini 4 Carbon」が貢献したとする論文をarXivに投稿しました。",
+          "body": "論文によれば、「任意の3次元の凸体は、自身を縮小して平行移動した8個のコピーで覆える」という主張の証明を、Gemini 4 Carbonを使った実験的な仕組みがほぼ人手を介さずに発見し、別のAIによる仕組みが証明の形式検証を担ったとされています。検証に使われた証明記述言語Leanによるチェックは、34ファイル・13,725行に及ぶといいます。",
+          "briefing": [
+            "3次元のHadwiger被覆問題の証明をarXivに投稿",
+            "GoogleのAI「Gemini 4 Carbon」が証明の発見と形式検証の両方に関与",
+            "形式検証は証明記述言語Leanで実施、34ファイル・13,725行に及ぶ",
+            "査読前のプレプリントで、4次元以上では問題は未解決のまま"
+          ],
+          "explanation": "Hadwiger被覆問題は1957年に提起された幾何学の未解決問題で、AIが人間の数学者と協働して長年の難問に取り組む事例としてまた一つ注目を集めています。前日の号で紹介したOpenAIによる別の数学的発見と合わせ、同じ時期に複数の研究グループがAIを使った数学研究の成果を相次いで発表している状況がうかがえます。ただし査読前のため、内容の正しさは今後の検証に委ねられます。"
+        },
+        {
+          "title": "偽の「Claude Code」スキルがWindows向け情報窃取マルウェアを配布 ― GitHub上に500弱のリポジトリ",
+          "category": "規制・倫理",
+          "source": "https://wccftech.com/fake-claude-code-plugins-are-stealing-passwords-from-windows-pcs-with-nearly-500-github-repositories-infected-and-even-security-scanners-fooled/",
+          "lead": "セキュリティ企業AIRは、人気の[[glossary:agent-skill|Agent Skills]]を装った偽の「Claude Code」向けスキルがGitHub上で配布され、Windows環境向けの情報窃取マルウェアを仕込んでいたと報告しました。研究者はこの攻撃を「TrojanPony」と名付けています。",
+          "body": "偽のスキルを導入すると、正規に署名されたNotepad++の更新プログラムを装った実行ファイルが起動し、Windows Defenderの検知対象から除外設定をした上で、認証情報を盗む「MopsStealer」というマルウェアを導入するとされています。報告時点で、この手口を使ったリポジトリはGitHub上に500弱見つかっており、一部はセキュリティスキャンを通過してスキル共有サイトに掲載され続けていたといいます。",
+          "briefing": [
+            "偽の「Claude Code」スキルがGitHub上で配布され、Windows向け情報窃取マルウェアを仕込んでいたと報告",
+            "セキュリティ企業AIRはこの攻撃を「TrojanPony」と命名、7月ごろから続いていたとみる",
+            "正規署名のNotepad++更新プログラムを偽装して悪意あるコードを実行する手口",
+            "確認されたリポジトリはGitHub上に500弱、一部はセキュリティスキャンも突破していた"
+          ],
+          "explanation": "Claude CodeのスキルやプラグインはユーザーのPC上でコードを実行できるため、公式の仕組みそのものに不正があるわけではなくても、出どころの怪しい配布物を導入すると強い権限ごと悪用されるリスクがあります。今回の手口は人気スキルの「改良版」を装って拡散した点が特徴で、Anthropicもプラグインの仕組み上、導入した拡張機能はユーザーと同じ権限で任意のコードを実行できると注意を呼びかけています。"
+        }
+      ]
+    },
     {
       "version": "v2026.12.08",
       "date": "2026年12月8日",
