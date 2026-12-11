@@ -3,6 +3,22 @@
 「どのバージョンに何が入っていて、今どの状態か」を新しいセッションでも即わかるようにする記録。
 静的サイトのため「ビルド」は存在せず、**push = デプロイ**(Cloudflare Workers が自動ビルド)。
 
+## 2026-12-12 v2026.12.12 定期更新(トレンド号)
+
+- **バージョン**: v2026.12.12 / **日付**: 2026年12月12日
+- **号のheadline**: Anthropic、新モデルの自動AI研究リスクを「不確実」に引き上げ事前学習を延期 ― Nvidia・Microsoft・OpenAI・NotionはAIエージェント間の文脈共有規格づくりに着手
+- **記事**: 5件(規制・倫理2・ツール・サービス1・新モデル1・研究・論文1)。既存の全114号の source/title と重複がないことを確認済み。
+  Anthropicが12/10、8月のリスク報告書への更新を発表(社内モデル「Model 7」が自動AI研究のリスク判断基準を越え評価を「低い」から「不確実」に変更。次期フラグシップの事前学習開始を11月予定から来年1月以降に延期)・
+  Nvidia・Microsoft・OpenAI・Notionが12/7、AIエージェント間で文脈を持ち運べる共通規格づくりの作業部会「Interoperable Context」発足を発表(MCP・AGENTS.md・プラグイン形式を土台に規格化。MCP/Agent Skills開発元のAnthropicは参加せず)・
+  Midjourneyが12/9、新基盤モデル「V9」を公開(ライブプレビュー・4Kアップスケーラー・シンキングモードを新搭載。重み公開・外部API提供はなし)・
+  カリフォルニア大学バークレー校が12月上旬、AI研究エージェント向けベンチマーク「FantasticML」を公開(機械学習研究48課題中45課題で既存の最高手法を上回るが、最高成績でも37課題は評価基準50点未達)・
+  米第2巡回区連邦控訴裁判所が12月上旬、Raw StoryとAlterNetによるOpenAI著作権訴訟で地裁の却下判断を取り消し審理再開を決定(著作権侵害の有無は未判断)、
+  いずれも初出。
+- **用語追加**: なし(既存の pretraining / alignment / agent-skill / mcp / hallucination / agent / benchmark / copyright-ai を使用)。
+- **主な更新ファイル**: `content/trends.json`
+- **配信**: Cloudflare Workers(push済み=自動デプロイ。コミット `0c182dc328c0b0aeb1e00c38d2595280046e7015`)。
+  完了メール送信済み(mri.benkyochannel@gmail.com / km.solo.developer@gmail.com)。
+
 ## 2026-12-11 v2026.12.11 定期更新(トレンド号)
 
 - **バージョン**: v2026.12.11 / **日付**: 2026年12月11日
