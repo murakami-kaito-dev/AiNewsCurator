@@ -3,6 +3,20 @@
 「どのバージョンに何が入っていて、今どの状態か」を新しいセッションでも即わかるようにする記録。
 静的サイトのため「ビルド」は存在せず、**push = デプロイ**(Cloudflare Workers が自動ビルド)。
 
+## 2026-12-23 v2026.12.23 定期更新(トレンド号)
+
+- **バージョン**: v2026.12.23 / **日付**: 2026年12月23日
+- **号のheadline**: 米上院がAI半導体の対中輸出規制パッケージを全会一致で可決 ― 仏Mistralは科学研究特化チーム「Discovery」を始動
+- **記事**: 2件(規制・倫理1・研究・論文1)。既存の全124号の source/title と重複がないことを確認済み。
+  WebSearchの標準検索では12/22前後の確度の高いトレンドが薄く、裏取りが取れた2件に絞った(水増しせず)。
+  米上院が12/20未明、対中AI半導体輸出規制を強化する包括法案「Export Controls Modernization Act」(AI Overwatch法・Chip Security法・MATCH法等を束ねたもの)を全会一致で可決、下院も週内に採決見通しで中国外務省は対抗措置を示唆・
+  仏Mistral AIが12/22、科学研究に特化した専門チーム「Mistral Discovery」を発表(CERN・ASML等と連携、オープンウェイトモデルMistral 5 Flash/Nanoで物理・数学の推論、手法・データも公開)、
+  いずれも初出。なお「Claude Opus/Sonnet 5.6」関連の情報はHacker News等で言及があったが、Anthropic公式での確認が取れず今号には含めなかった。
+- **用語追加**: なし(既存の gpu / open-weight を使用)。
+- **主な更新ファイル**: `content/trends.json`
+- **配信**: Cloudflare Workers(push済み=自動デプロイ。コミット `4706670`)。
+  完了メール送信済み(mri.benkyochannel@gmail.com / km.solo.developer@gmail.com)。
+
 ## 2026-12-22 v2026.12.22 定期更新(トレンド号)
 
 - **バージョン**: v2026.12.22 / **日付**: 2026年12月22日
