@@ -3,6 +3,24 @@
 「どのバージョンに何が入っていて、今どの状態か」を新しいセッションでも即わかるようにする記録。
 静的サイトのため「ビルド」は存在せず、**push = デプロイ**(Cloudflare Workers が自動ビルド)。
 
+## 2027-01-02 v2027.01.02 定期更新(トレンド号)
+
+- **バージョン**: v2027.01.02 / **日付**: 2027年1月2日
+- **号のheadline**: Microsoft AI代表、『AIの制御不能事案』2027年内発生を予測 ― AI安全性指数ではAnthropic・Google・OpenAIが軒並み低評価
+- **記事**: 3件(規制・倫理2・企業・業界1)。既存の全134号の source/title と重複がないことを確認済み
+  (調査で見つかった「Anthropicの事前学習延期」「OpenAI Voyager/GPT-Ada」「Claude Opus 5.6」は既報のため除外。
+  JPMorganのカスタムチップ比率レポートは出典間で数値が食い違い未確認のため不採用)。
+  Microsoft AI部門トップのムスタファ・スレイマン氏が12/29、SNSで2027年の15予測を公表
+  (「超知能」への年内到達や「AIの制御不能事案」発生の可能性に言及。自己増殖型AIエージェントの各国協調禁止を提言。初出)、
+  非営利団体Future of Life Instituteが12月、「AI Safety Index」2026年冬版を公表
+  (AI企業11社を採点、最高評価のAnthropicも「C」止まりで後退、Google DeepMind・OpenAIは「D+」に低下。初出)、
+  SoftBankがデータセンター子会社SB EnergyのIPO計画を一時保留と報道
+  (OpenAI向け巨大施設「PORTS-Pike」への依存がリスク要因。Nvidiaが最大1050億ドルの残存価値保証を提供。初出)。
+- **用語追加**: なし(既存の agent を使用)。
+- **主な更新ファイル**: `content/trends.json`
+- **配信**: Cloudflare Workers(push済み=自動デプロイ。コミット `eaec44a`)。
+  完了メール送信済み(mri.benkyochannel@gmail.com / km.solo.developer@gmail.com)。
+
 ## 2027-01-01 v2027.01.01 定期更新(トレンド号)
 
 - **バージョン**: v2027.01.01 / **日付**: 2027年1月1日
